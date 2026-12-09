@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe Details | Recipe Finder</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <a href="/" class="logo">Recipe Finder</a>
+
+        <div class="nav-links">
+            <a href="/">Home</a>
+            <a href="/recipes.html">Explore Recipes</a>
+            <a href="/favorites.html">Favorites</a>
+            <a href="/my-recipes.html">My Recipes</a>
+            <a href="/preferences.html">Preferences</a>
+        </div>
+
+        <div id="account-links"></div>
+    </nav>
+
+    <main class="section">
+
+        <a href="/recipes.html">Back to Recipes</a>
+
+        <div id="recipe-details" class="recipe-details">
+
+            <h1 id="recipe-name">Loading recipe...</h1>
+            <p id="recipe-description"></p>
+            <p id="recipe-cuisine"></p>
+            <p id="recipe-meal-type"></p>
+
+            <button type="button" id="save-favorite" class="button">
+                Save to Favorites
+            </button>
+
+            <div class="recipe-info">
+                <p id="recipe-servings"></p>
+                <p id="recipe-prep-time"></p>
+                <p id="recipe-cooking-time"></p>
+                <p id="recipe-difficulty"></p>
+            </div>
+
+            <h2>What You'll Need</h2>
+            <p id="recipe-ingredients"></p>
+
+            <h2>Let's Get Cooking</h2>
+            <p id="recipe-instructions"></p>
+
+            <h2>Nutrition Per Serving</h2>
+
+            <div class="nutrition-grid">
+                <p id="recipe-calories"></p>
+                <p id="recipe-protein"></p>
+                <p id="recipe-carbs"></p>
+                <p id="recipe-fats"></p>
+                <p id="recipe-fiber"></p>
+                <p id="recipe-sugar"></p>
+                <p id="recipe-sodium"></p>
+            </div>
+
+        </div>
+
+        <p id="message"></p>
+
+    </main>
+
+    <footer>
+        <h3>Recipe Finder</h3>
+        <p>Made for food lovers, with love.</p>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/recipes.js"></script>
+
+</body>
+</html>

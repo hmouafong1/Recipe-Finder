@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Recipes | Recipe Finder</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="/" class="logo">Recipe Finder</a>
+
+            <div class="nav-links">
+                <a href="/">Home</a>
+                <a href="/recipes.html">Explore Recipes</a>
+                <a href="/favorites.html">Favorites</a>
+                <a href="/my-recipes.html">My Recipes</a>
+                <a href="/preferences.html">Preferences</a>
+            </div>
+
+            <div id="account-links">
+                <a href="/login.html">Log In</a>
+                <a href="/register.html" class="button">Join Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main class="section">
+        <h1>Find Your Next Favorite</h1>
+
+        <p>Something delicious for every mood and craving.</p>
+
+        <form id="search-form" class="filter-form">
+
+            <input type="search" id="search" placeholder="What are you craving?">
+
+            <select id="cuisine">
+                <option value="">All Cuisines</option>
+            </select>
+
+            <select id="category">
+                <option value="">All Categories</option>
+            </select>
+
+            <select id="meal-type">
+                <option value="">All Meals</option>
+                <option value="Breakfast">Breakfast</option>
+                <option value="Lunch">Lunch</option>
+                <option value="Dinner">Dinner</option>
+                <option value="Snack">Snack</option>
+                <option value="Dessert">Dessert</option>
+            </select>
+
+            <button type="submit" class="button">Find Recipes</button>
+
+        </form>
+
+        <h2>Explore Something Delicious</h2>
+
+        <p id="recipe-count"></p>
+
+        <div id="recipe-list" class="recipe-grid"></div>
+    </main>
+
+    <footer>
+        <h3>Recipe Finder</h3>
+        <p>Made for food lovers, with love.</p>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/recipes.js"></script>
+</body>
+</html>
